@@ -79,6 +79,8 @@
 .transactions-table-title-container,
 .transactions-table-title-container-active,
 .transactions-table-title-container-expanded {
+    overflow-wrap: anywhere;
+    white-space: nowrap;
     background-color: #dddddd;
     display: block;
     border: 1px solid #bbbbbb;
@@ -91,6 +93,7 @@
     border: 1px solid #999999;
 }
 .transactions-table-title-container-expanded {
+    min-width: 0;
     background-color: #cccccc;
     font-size: 18px;
     width: 100%;
