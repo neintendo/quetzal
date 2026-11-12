@@ -101,7 +101,7 @@ const TransactionDetail = ({
         if (notes !== "") {
           requestData.notes = notes;
         }
-        if (notes.length < 1) {
+        if (notes === null || notes.length < 1) {
           requestData.notes = null;
         }
       }
