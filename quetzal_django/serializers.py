@@ -86,6 +86,10 @@ class AccountSerializer(serializers.ModelSerializer):
     def validate(self, attrs):
         account = attrs.get("name")
 
+        # Skip validation for unchanged account name updates
+        if self.instance and account == self.instance.name:
+            return attrs
+
         if Account.objects.filter(
             user=self.context["request"].user, name=account
         ).exists():
