@@ -209,6 +209,11 @@ const Transactions = () => {
               title="Select multiple transactions"
             >
               {"▒"}
+              {showFilterView && (
+                <>
+                  <br />▒<br />▒<br />▒<br />▒<br />▒
+                </>
+              )}
             </div>
             {selectedTransactionsCount > 0 ? (
               <div
