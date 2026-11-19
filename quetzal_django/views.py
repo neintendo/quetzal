@@ -381,7 +381,6 @@ class CategoriesChartView(APIView):
         # Filters request by date
         start_date = request.GET.get("start_date")
         if start_date:
-            print("huh")
             transactions = transactions.filter(datetime__date__gte=start_date)
 
         end_date = request.GET.get("end_date")
